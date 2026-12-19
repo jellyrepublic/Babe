@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Abby ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- INTRO -->
+<section class="screen active" id="intro">
+  <span class="sparkle top-left">✧</span>
+  <span class="sparkle top-right">♥</span>
+  <span class="sparkle bottom-left">✦</span>
+  <span class="sparkle bottom-right">✧</span>
+
+  <div class="intro-heart">♥</div>
+  <h1>Happiest Birthday, Abby!</h1>
+
+  <p class="subtitle">
+    A little surprise, made with lots of love.
+    <br>
+    From the people who are so happy to have you in their lives.
+  </p>
+
+  <button onclick="showCake()">Open your birthday surprise ♡</button>
+  <p class="small">A special little celebration just for you.</p>
+</section>
+
+<!-- CAKE -->
+<section class="screen" id="cakeScreen">
+  <h1>Make a Wish, Abby!</h1>
+
+  <p class="subtitle">
+    Close your eyes, make your sweetest wish,
+    <br>and blow out your candle. ❤️
+  </p>
+
+  <div class="cake-area">
+    <div class="plate"></div>
+    <div class="cake">
+      <div class="icing"></div>
+    </div>
+    <div class="candle">
+      <div class="flame" id="flame"></div>
+      <div class="smoke" id="smoke">〰</div>
+    </div>
+  </div>
+
+  <button id="blowBtn" onclick="blowCandle()">Blow the candle 🕯️</button>
+  <p class="small" id="cakeHint">Your birthday magic is waiting...</p>
+</section>
+
+<!-- BALLOONS -->
+<section class="screen" id="balloonScreen">
+
+  <h1>A Little Love for You</h1>
+
+  <p class="subtitle">
+    Seven balloons. Seven birthday wishes.
+    <br>Each one comes from someone who cares about you. ❤️
+  </p>
+
+  <div class="balloon-stage" id="balloonStage"></div>
+
+  <p class="instruction" id="balloonInstruction">
+    Tap the balloon to reveal your first surprise!
+  </p>
+
+  <p class="counter" id="counter">Balloon 1 of 7</p>
+</section>
+
+<!-- FINAL -->
+<section class="screen" id="finalScreen">
+
+  <div class="final-heart">♥</div>
+  <h1>To Our Abby</h1>
+
+  <p class="final-text">
+    Happiest birthday to our beautiful girl! ❤️
+
+    Who knew that people meeting through a screen
+    could become such a lovely part of each other's lives?
+
+    We may have met online, but every laugh,
+    every conversation, every silly moment
+    and every memory we've made means so much.
+
+    Even though miles separate us,
+    we hope you always feel surrounded by love.
+
+    Thank you for being a part of our little online family.
+    We are so grateful that life brought us together.
+
+    May this new chapter bring you happiness,
+    success, good health and countless reasons to smile.
+
+    And hopefully, one day, all these online friendships
+    will turn into the most beautiful real-life memories.
+
+    We love you, Abby!
+  </p>
+
+  <h1 class="ending-title">Happy Birthday! ❤️</h1>
+  <p class="subtitle">Forever your online family. 🍒</p>
+</section>
+
+<!-- MESSAGE POPUP -->
+<div class="popup" id="popup">
+  <div class="message-card">
+    <h2 id="sender"></h2>
+    <p id="message"></p>
+    <p class="signature" id="signature"></p>
+
+    <button class="close" onclick="nextBalloon()">
+      Continue to the next surprise ❤️
+    </button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
